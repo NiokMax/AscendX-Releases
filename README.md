@@ -6,7 +6,9 @@ A native desktop launcher for Minecraft Java Edition. Keep separate mod sets and
 
 [Portable launcher](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX.exe) · [Release notes](https://github.com/NiokMax/AscendX-Releases/releases/latest) · [SHA-256 checksums](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/SHA256SUMS.txt)
 
-**Linux** — AppImage, Debian and tar packages are pending native testing. No Linux release is available yet.
+**Linux x86-64 preview** — The 1.2.0 draft targets Ubuntu 26.04 with glibc 2.43 or newer. Linux downloads are pending public release. The packages require desktop libraries including GTK 3, OpenGL and XKB.
+
+For preview testers, verify the downloaded file against SHA256SUMS.txt. On Ubuntu, install the Debian package with `sudo apt install ./AscendX-Linux-amd64.deb` to resolve dependencies. For the AppImage, run `chmod +x AscendX-Linux.AppImage` followed by `./AscendX-Linux.AppImage`. For the portable archive, extract into an empty folder and run `./usr/bin/AscendX`.
 
 ### Get started
 
