@@ -6,22 +6,22 @@ A native desktop launcher for Minecraft Java Edition. Keep separate mod sets and
 
 [Portable launcher](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX.exe) · [Release notes](https://github.com/NiokMax/AscendX-Releases/releases/latest) · [SHA-256 checksums](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/SHA256SUMS.txt)
 
-**Linux x86-64 preview** — The 1.2.0 draft targets Ubuntu 26.04 with glibc 2.43 or newer. Linux downloads are pending public release. The packages require desktop libraries including GTK 3, OpenGL and XKB.
+**Linux x86-64** — [Debian installer](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX-Linux-amd64.deb) · [AppImage](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX-Linux.AppImage) · [Portable archive](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX-Linux-x86_64.tar.gz). Tested on Ubuntu 26.04 under WSL 2 with X11. Requires glibc 2.43 or newer. The packages require desktop libraries including GTK 3, OpenGL and XKB.
 
-For preview testers, verify the downloaded file against SHA256SUMS.txt. On Ubuntu, install the Debian package with `sudo apt install ./AscendX-Linux-amd64.deb` to resolve dependencies. For the AppImage, run `chmod +x AscendX-Linux.AppImage` followed by `./AscendX-Linux.AppImage`. For the portable archive, extract into an empty folder and run `./usr/bin/AscendX`.
+Verify the downloaded file against SHA256SUMS.txt. On Ubuntu, install the Debian package with `sudo apt install ./AscendX-Linux-amd64.deb` to resolve dependencies. For the AppImage, run `chmod +x AscendX-Linux.AppImage` followed by `./AscendX-Linux.AppImage`. For the portable archive, extract into an empty folder and run `./usr/bin/AscendX`.
 
 ### Get started
 
 1. Use Windows x64 with a graphics driver that supports OpenGL 3.3. Allow space for the selected game, Java runtime, mods and worlds. Requirements vary by Minecraft version.
 2. Run the installer for your Windows account or launch the portable executable. The Windows packages are unsigned. If security software reports a threat, stop and report the detection.
-3. Use your Microsoft account with a Minecraft Java entitlement for online play. Open **Library → Download Minecraft** in 1.0.4. In the upcoming interface, select **Instances → Create Instance**.
+3. Use your Microsoft account with a Minecraft Java entitlement for online play. Open **Library → Download Minecraft** in 1.0.4. In 1.2.0, select **Instances → Create Instance**.
 4. Choose the Minecraft version and loader. For unmodified Minecraft select Vanilla. Check the available loader builds before adding mods, then return to Home and select **Play**.
 
 The version selector includes releases, snapshots and historical builds. Loader availability depends on the game version. Each instance keeps its own files. Back up worlds before changing versions. Wardrobe previews do not guarantee visibility to other players.
 
-### AscendX 1.2.0 preview
+### AscendX 1.2.0
 
-These screenshots show a test build. The Windows links above always download the latest public release.
+The Windows links above always download the latest public release.
 
 ![AscendX Home using a demonstration profile](home.png)
 
