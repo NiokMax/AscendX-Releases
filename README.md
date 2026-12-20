@@ -17,7 +17,9 @@ A native desktop launcher for Minecraft Java Edition. Keep separate mod sets and
 
 The version selector includes releases, snapshots and historical builds. Loader availability depends on the game version. Each instance keeps its own files. Back up worlds before changing versions. Wardrobe previews do not guarantee visibility to other players.
 
-### Preview of the upcoming interface
+### AscendX 1.2.0 preview
+
+These screenshots show a test build. The Windows links above always download the latest public release.
 
 ![AscendX Home using a demonstration profile](home.png)
 
@@ -33,6 +35,6 @@ If the window does not open, check the graphics driver and OpenGL support. For a
 
 Instances and account settings are stored locally. Authentication, version checks, downloads, server queries and optional connected services involve network requests to their providers. Review Discord activity preferences before enabling presence. Never post tokens, account databases, private server addresses or complete logs.
 
-[Report an issue](https://github.com/NiokMax/AscendX-Releases/issues/new) with the launcher version, operating system and steps to reproduce. Remove personal details from screenshots and reports first.
+[Join the support Discord](https://discord.gg/y8GxJV9YtG) or [report an issue](https://github.com/NiokMax/AscendX-Releases/issues/new) with the launcher version, operating system and steps to reproduce. Remove personal details from screenshots and reports first.
 
 This repository distributes compiled releases and documentation. AscendX is independent of Mojang and Microsoft.
