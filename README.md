@@ -1,22 +1,38 @@
 # AscendX Client
 
+A native desktop launcher for Minecraft Java Edition. Keep separate mod sets and worlds, manage downloads, and preview skins and accessories in the Wardrobe.
+
 ## [Download for Windows x64](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX-Setup.exe)
 
-Choose the installer above for a new installation. These links always point to the latest stable release.
+[Portable launcher](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX.exe) · [Release notes](https://github.com/NiokMax/AscendX-Releases/releases/latest) · [SHA-256 checksums](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/SHA256SUMS.txt)
 
-[Portable launcher](https://github.com/NiokMax/AscendX-Releases/releases/latest/download/AscendX.exe) · [What's new](https://github.com/NiokMax/AscendX-Releases/releases/latest) · [Previous versions](https://github.com/NiokMax/AscendX-Releases/releases)
+**Linux** — AppImage, Debian and tar packages are pending native testing. No Linux release is available yet.
 
-### Already have AscendX?
+### Get started
 
-AscendX checks for updates when you open it by default. You can also open **Settings → Updates → Check for Updates**. Close Minecraft before updating.
+1. Use Windows x64 with a graphics driver that supports OpenGL 3.3. Allow space for the selected game, Java runtime, mods and worlds. Requirements vary by Minecraft version.
+2. Run the installer for your Windows account or launch the portable executable. The Windows packages are unsigned. If security software reports a threat, stop and report the detection.
+3. Use your Microsoft account with a Minecraft Java entitlement for online play. Open **Library → Download Minecraft** in 1.0.4. In the upcoming interface, select **Instances → Create Instance**.
+4. Choose the Minecraft version and loader. For unmodified Minecraft select Vanilla. Check the available loader builds before adding mods, then return to Home and select **Play**.
 
-- **1.0.2 and earlier** — Choose **Update Now**, then **Update & Restart**.
-- **1.0.3 and later** — Choose **Update Launcher**. AscendX verifies the download and restarts automatically.
+The version selector includes releases, snapshots and historical builds. Loader availability depends on the game version. Each instance keeps its own files. Back up worlds before changing versions. Wardrobe previews do not guarantee visibility to other players.
 
-No uninstall is required. Your accounts, worlds, mods and settings stay in place.
+### Preview of the upcoming interface
 
-### Choose a Minecraft version
+![AscendX Home using a demonstration profile](home.png)
 
-Open **Library → Download Minecraft**, select a version, then choose **Vanilla**, **Fabric**, **Forge** or **NeoForge**. Select **Download & Install** to begin.
+![Compact Wardrobe with wings and player preview](wardrobe.png)
 
-The Windows installer has no Authenticode publisher signature. AscendX verifies in-app updates using signed metadata.
+### Updates and troubleshooting
+
+Close Minecraft before updating. AscendX checks at startup by default. Use **Settings → Updates → Check for Updates** and choose **Update Launcher**. On earlier builds choose **Update Now**, then **Update & Restart**. In-app updates use signed metadata and package hashes.
+
+If the window does not open, check the graphics driver and OpenGL support. For a game launch failure, check Java and the mod loader, then use instance repair. For a security alert, record the product, exact detection name, file hash and launcher version. Do not bypass the warning.
+
+### Privacy and support
+
+Instances and account settings are stored locally. Authentication, version checks, downloads, server queries and optional connected services involve network requests to their providers. Review Discord activity preferences before enabling presence. Never post tokens, account databases, private server addresses or complete logs.
+
+[Report an issue](https://github.com/NiokMax/AscendX-Releases/issues/new) with the launcher version, operating system and steps to reproduce. Remove personal details from screenshots and reports first.
+
+This repository distributes compiled releases and documentation. AscendX is independent of Mojang and Microsoft.
