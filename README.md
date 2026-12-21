@@ -10,6 +10,10 @@ A native desktop launcher for Minecraft Java Edition. Keep separate mod sets and
 
 Verify the downloaded file against SHA256SUMS.txt. On Ubuntu, install the Debian package with `sudo apt install ./AscendX-Linux-amd64.deb` to resolve dependencies. For the AppImage, run `chmod +x AscendX-Linux.AppImage` followed by `./AscendX-Linux.AppImage`. For the portable archive, extract into an empty folder and run `./usr/bin/AscendX`.
 
+### Windows installer preview
+
+Version 1.3.0 is in testing. The download links above still point to the public release. In the preview, choose a dedicated installation folder, review the required disk space, select shortcuts and click **Install**. Use **Settings → Updates** for future versions. To remove the preview, use **Windows Settings → Apps → AscendX Client → Uninstall**. Your worlds and settings are kept.
+
 ### Get started
 
 1. Use Windows x64 with a graphics driver that supports OpenGL 3.3. Allow space for the selected game, Java runtime, mods and worlds. Requirements vary by Minecraft version.
